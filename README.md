@@ -175,7 +175,7 @@ Citation metadata is in [`CITATION.cff`](CITATION.cff). The four authors share e
 
 ## Disclosure and corrections
 
-SuperTruth sells health data verification products, and three of the authors are its officers. The fourth, Leann Sims, is Chief Executive Officer of MedSync, a US health information exchange that works with SuperTruth; the state layer asks about consent for health information exchange and does not name or score MedSync or any other exchange. imaware, an affiliate of SuperTruth, provides testing services under agreements with some US state governments; the index scores the United States as one country, and the state layer gives no state a score or a rank. We built this index and chose its stories ourselves. No government, health system, company or person paid to be included or had any say in the scores.
+SuperTruth sells health data verification products. All four authors are officers of SuperTruth. Leann Sims became President on December 7, 2026, after the index came out in October. The state layer does not score any exchange. imaware, an affiliate of SuperTruth, provides testing services under agreements with some US state governments; the index scores the United States as one country, and the state layer gives no state a score or a rank. We built this index and chose its stories ourselves. No government, health system, company or person paid to be included or had any say in the scores.
 
 **Press and interviews:** Rheanna Crescenzo, press@supertruth.ai
 
